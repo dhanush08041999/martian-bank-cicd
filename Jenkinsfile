@@ -14,5 +14,12 @@ pipeline {
                 sh 'ls -la'
             }
         }
+
+        stage('Docker Build') {
+            steps {
+                sh 'docker compose version'
+                sh 'docker compose build'
+            }
+        }
     }
 }
